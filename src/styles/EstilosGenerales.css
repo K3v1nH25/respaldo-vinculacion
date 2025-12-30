@@ -1,0 +1,33 @@
+/* Importar variables */
+@import './variables.css';
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--bg-blanco);
+  color: var(--text-normal);
+}
+
+
+.titulo-seccion {
+  color: var(--color-primario);
+  font-weight: 700;
+  text-transform: uppercase;
+  text-align: center;
+  margin: 1.5rem 0;
+}
+
+.barra-informacion {
+  background-color: var(--color-secundario);
+  color: var(--text-white);
+  padding: 1rem;
+  border-top: 4px solid var(--color-primario);
+}
+
+.nav-link-custom {
+  font-weight: 600;
+  color: var(--text-normal) !important;
+}
+
+.nav-link-custom:hover {
+  color: var(--color-primario) !important;
+}

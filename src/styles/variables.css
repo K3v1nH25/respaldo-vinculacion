@@ -1,0 +1,8 @@
+:root {
+  --color-primario: #0056b3;      /* Azul Institucional */
+  --color-secundario: #17a2b8;    /* Turquesa Info */
+  --color-accent: #e85d04;       /* Naranja Resultados */
+  --bg-blanco: #f8f9fa;
+  --text-normal: #212529;
+  --text-white: #ffffff;
+}
