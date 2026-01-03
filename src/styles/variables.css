@@ -1,8 +1,35 @@
+/* ============================================================
+   ARCHIVO: src/styles/variables.css
+   DESCRIPCIÓN: Paleta de colores institucional y variables globales
+   ============================================================ */
+
 :root {
-  --color-primario: #0056b3;      /* Azul Institucional */
-  --color-secundario: #17a2b8;    /* Turquesa Info */
-  --color-accent: #e85d04;       /* Naranja Resultados */
-  --bg-blanco: #f8f9fa;
-  --text-normal: #212529;
-  --text-white: #ffffff;
+  /* --- PALETA DE COLORES (Basada en tus imágenes) --- */
+  
+  /* Azul Institucional (Logo SEVEE y Títulos Principales) */
+  --color-primary: #2e6db4; 
+  
+  /* Turquesa Vibrante (Fondo del Filtro Lateral y Barra Info) */
+  --color-secondary: #009cb4; 
+  
+  /* Naranja (Botón 'Primera Vuelta' y destacados) */
+  --color-accent: #f7941d;
+  
+  /* Gris Oscuro / Negro (Fondo del Footer) */
+  --bg-footer: #1d1d1b;
+  
+  /* Azul Muy Claro (Fondos suaves de secciones) */
+  --bg-soft: #f0f8fb; 
+  
+  /* Blancos y Grises de Texto */
+  --text-main: #333333;       /* Texto general */
+  --text-muted: #6c757d;      /* Texto secundario */
+  --bg-light: #f8f9fa;        /* Fondo general */
+
+  /* --- TIPOGRAFÍA --- */
+  /* Oswald: Solo para Títulos grandes */
+  --font-titles: 'Oswald', sans-serif;
+  
+  /* Open Sans: Para TODO lo demás (Párrafos, Tablas, Menús) */
+  --font-body: 'Open Sans', sans-serif;
 }

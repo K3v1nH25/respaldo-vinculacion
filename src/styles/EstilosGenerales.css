@@ -1,33 +1,157 @@
-/* Importar variables */
-@import './variables.css';
+/* ============================================================
+   ARCHIVO: src/styles/EstilosGenerales.css
+   DESCRIPCIÓN: Estilos maestros del sitio SEVEE
+   ============================================================ */
 
+/* 1. IMPORTACIONES OBLIGATORIAS */
+@import './fonts.css';      /* Las fuentes locales */
+@import './variables.css';  /* Los colores */
+
+/* 2. REGLA DE ORO: CONFIGURACIÓN BASE (Open Sans para todo) */
 body {
-  font-family: 'Segoe UI', sans-serif;
-  background-color: var(--bg-blanco);
-  color: var(--text-normal);
+  font-family: var(--font-body); /* Aplica Open Sans por defecto a toda la web */
+  color: var(--text-main);
+  background-color: #fff;
+  line-height: 1.6; /* Mejor lectura en párrafos */
 }
 
+/* Forzamos Open Sans específicamente en elementos que a veces los navegadores ignoran */
+p, span, small, a, li, 
+td, th, tr, table,          /* Tablas de resultados */
+input, select, textarea,    /* Formularios y filtros */
+.btn, button,               /* Botones con texto normal */
+.card-text, .footer-text {
+  font-family: var(--font-body) !important;
+}
+
+/* 3. TÍTULOS (Oswald) */
+/* Solo los encabezados grandes usan Oswald y Mayúsculas */
+h1, h2, h3, h4, h5, 
+.titulo-seccion, 
+.navbar-brand,
+.sidebar-filtro label { /* Las etiquetas del filtro también se ven bien en Oswald */
+  font-family: var(--font-titles);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
 
 .titulo-seccion {
-  color: var(--color-primario);
+  color: var(--color-primary);
   font-weight: 700;
-  text-transform: uppercase;
   text-align: center;
-  margin: 1.5rem 0;
+  margin: 2rem 0;
+  font-size: 2.5rem;
 }
 
-.barra-informacion {
-  background-color: var(--color-secundario);
-  color: var(--text-white);
-  padding: 1rem;
-  border-top: 4px solid var(--color-primario);
+/* 4. MENÚ DE NAVEGACIÓN (Navbar) */
+.navbar-sevee {
+  background-color: #fff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
 }
 
 .nav-link-custom {
+  font-family: var(--font-body); /* Menú en Open Sans */
   font-weight: 600;
-  color: var(--text-normal) !important;
+  color: #555 !important;
+  margin-left: 1rem;
+  transition: color 0.3s ease;
 }
 
-.nav-link-custom:hover {
-  color: var(--color-primario) !important;
+/* Hover: Se pinta azul al pasar el mouse */
+.nav-link-custom:hover, 
+.nav-link-custom.active {
+  color: var(--color-primary) !important;
+}
+
+/* 5. FILTRO LATERAL (Barra Turquesa) */
+.sidebar-filtro {
+  background-color: var(--color-secondary); /* Turquesa */
+  color: #fff;
+  padding: 20px;
+  min-height: 100%;
+}
+
+.sidebar-filtro label {
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+  display: block;
+}
+
+/* Estilo de los Selects (Cuadros de opción) */
+.sidebar-filtro .form-select {
+  background-color: rgba(255, 255, 255, 0.1); /* Transparente */
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: #fff;
+  margin-bottom: 15px;
+  font-family: var(--font-body); /* Texto interno en Open Sans */
+}
+
+/* Hover en los inputs del filtro */
+.sidebar-filtro .form-select:hover,
+.sidebar-filtro .form-select:focus {
+  background-color: rgba(255, 255, 255, 0.25);
+  border-color: #fff;
+  cursor: pointer;
+}
+
+/* Corrección para opciones desplegadas (fondo blanco texto negro) */
+.sidebar-filtro .form-select option {
+  color: #333;
+  background-color: #fff;
+}
+
+/* 6. BOTONES DE VUELTA (Naranja vs Blanco) */
+.btn-vuelta {
+  font-family: var(--font-titles); /* Excepción: Estos botones usan Oswald */
+  border: none;
+  padding: 10px 30px;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.btn-vuelta.activo {
+  background-color: var(--color-accent); /* Naranja */
+  color: #fff;
+}
+
+.btn-vuelta.inactivo {
+  background-color: #fff;
+  color: #333;
+  border: 1px solid #ddd;
+}
+
+.btn-vuelta.inactivo:hover {
+  background-color: #f1f1f1; /* Gris muy clarito al pasar mouse */
+}
+
+/* 7. TABLAS DE RESULTADOS (Estilo limpio) */
+.table-sevee th {
+  background-color: var(--color-secondary); /* Cabecera Turquesa */
+  color: #fff;
+  font-weight: 600;
+  border: none;
+}
+
+.table-sevee td {
+  font-size: 0.9rem; /* Texto un poco más pequeño */
+  vertical-align: middle;
+}
+
+/* 8. FOOTER (Pie de Página Oscuro) */
+.footer-sevee {
+  background-color: var(--bg-footer); /* Negro suave */
+  color: #fff;
+  padding-top: 40px;
+  border-top: 4px solid #333;
+}
+
+.footer-text, .footer-sevee p, .footer-sevee a {
+  font-family: var(--font-body); /* Todo el texto del footer en Open Sans */
+  color: #ccc;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.footer-sevee a:hover {
+  color: #fff; /* Se vuelve blanco brillante al pasar mouse */
 }
